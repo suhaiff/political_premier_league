@@ -17,6 +17,12 @@ class Settings(BaseSettings):
     cors_origins: list[str] = ["http://localhost:3000"]
     database_url: str | None = None
 
+    supabase_url: str | None = None
+    supabase_jwt_secret: str | None = None
+    supabase_jwt_audience: str = "authenticated"
+    supabase_jwks_url: str | None = None
+    supabase_jwt_issuer: str | None = None
+
     model_config = SettingsConfigDict(
         env_file=BACKEND_ENV_FILE,
         env_file_encoding="utf-8",
