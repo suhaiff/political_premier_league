@@ -12,6 +12,8 @@ dependencies = [
   "uvicorn[standard]>=0.34,<1.0",
   "pydantic-settings>=2.7,<3.0",
   "sqlalchemy>=2.0,<3.0",
+  "psycopg[binary]>=3.2,<4.0",
+  "alembic>=1.14,<2.0",
 ]
 
 [project.optional-dependencies]
@@ -19,6 +21,10 @@ test = [
   "pytest>=8.3,<9.0",
   "httpx>=0.28,<1.0",
 ]
+
+[tool.setuptools.packages.find]
+include = ["app*"]
+exclude = ["tests*", "alembic*"]
 
 [tool.pytest.ini_options]
 addopts = "-ra"

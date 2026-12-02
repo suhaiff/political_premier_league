@@ -1,0 +1,3 @@
+Generic Alembic environment for the PPL backend.
+
+This directory contains migration configuration only. No migrations have been generated or executed.
